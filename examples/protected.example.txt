@@ -1,0 +1,54 @@
+# protected.example.txt
+# Patterns for things you want to PROTECT from the waste list
+# (airlines, travel companies, etc. that you do NOT want to delete)
+
+# Airlines
+united
+delta
+american
+jetblue
+spirit
+frontier
+alaska
+hawaiian
+southwest
+lufthansa
+airfrance
+british airways
+emirates
+qatar
+klm
+singapore air
+
+# Travel / Booking
+expedia
+kayak
+airbnb
+vrbo
+booking.com
+priceline
+orbitz
+travelocity
+hotels.com
+tripadvisor
+skyscanner
+hopper
+google flights
+
+# Hotels / loyalty (receipts etc. - do not delete marriott etc.)
+marriott
+marriot
+bonvoy
+marriottbonvoy
+@email-marriott
+royalcaribbean
+arguscarhire
+
+# Rental cars (receipts)
+avis
+hertz
+enterprise
+nationalcar
+alamo
+
+# Add more as needed

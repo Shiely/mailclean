@@ -1,0 +1,29 @@
+{
+  "description": "Example cleaning rules for mailclean (future use / reference)",
+  "rules": [
+    {
+      "name": "old-newsletters",
+      "folder": "INBOX",
+      "older_than_days": 180,
+      "from_contains": "newsletter",
+      "description": "Old emails from anything containing 'newsletter' in sender"
+    },
+    {
+      "name": "bulk-promo",
+      "folder": "INBOX",
+      "older_than_days": 90,
+      "subject_contains": "unsubscribe|offer|deal|sale",
+      "description": "Promotional mail with typical subject keywords"
+    },
+    {
+      "name": "empty-spam",
+      "folder": "Spam",
+      "description": "Delete everything in Spam"
+    },
+    {
+      "name": "empty-trash",
+      "folder": "Trash",
+      "description": "Delete everything in Trash"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Translations
+*.mo
+*.pot
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Project specific
+.last_cleanup_run
+*.csv
+*.log
+senders_to_delete.csv
+discovered_*.csv
+
+# Never commit personal data or generated email lists
+# (these contain real sender addresses from your inbox)
+keepers.txt
+archive/
+candidates*.txt
+waste*.txt
+*merged*.txt
+*deep*.txt
+top*.txt
+next*.txt
+very_deep*.txt
+deeper*.txt
+post*.txt
+batch*.txt
+*_10x.txt
+*_time*.txt
+*_next*.txt
+*_post*.txt
+*_cleanup*.txt
+*_fresh*.txt
+*_deep*.txt
+
+# Build artifacts
+mailclean.egg-info/

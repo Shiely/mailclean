@@ -1,0 +1,44 @@
+# keepers.example.txt
+#
+# Copy this to keepers.txt (in the project root) and customize with your own patterns.
+#
+# These patterns are used to PROTECT (keep/archive) emails from deletion.
+# They are simple substring matches against the sender address (the From: field).
+# Lowercase is recommended for matching.
+#
+# Recommended workflow:
+#
+# 1. Archive keepers BEFORE deleting anything:
+#    python3 -m mailclean archive --from-file keepers.txt --dir ./archive/keepers/
+#
+# 2. Use them when generating waste lists so protected addresses are never deleted:
+#    python3 -m mailclean generate-waste candidates.txt
+#
+# 3. Never commit your real keepers.txt — it contains your personal addresses.
+
+# === Personal / Family / Work addresses you want to KEEP ===
+# Add one pattern per line (substring match on the email address).
+
+# Your own addresses
+# you@example.com
+# yourname76
+
+# Family & close contacts
+# family@domain.com
+# @familydomain.com
+
+# Work / professional
+# @yourcompany.com
+
+# Organizations or services you want to keep (newsletters, receipts, etc.)
+# orgname@
+# @orgname.org
+
+# Domains you always trust
+# @gmail.com
+# @yahoo.com
+# @icloud.com
+# @proton.me
+
+# Tip: Start by archiving your "Keep" or personal folders, then inspect
+# the .eml files or use top-senders to discover good patterns to add here.

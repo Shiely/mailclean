@@ -1,0 +1,36 @@
+[project]
+name = "mailclean"
+version = "0.1.0"
+description = "A utility to safely clean out your Yahoo email account via IMAP"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "mailclean"}
+]
+dependencies = [
+    "typer[all]>=0.12.0",
+    "imap-tools>=1.5.0",
+    "python-dotenv>=1.0.0",
+    "rich>=13.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.4",
+]
+
+[project.scripts]
+mailclean = "mailclean.cli:app"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
